@@ -1,0 +1,34 @@
+# 数据处理和分析
+pandas>=1.5.0
+numpy>=1.21.0
+scipy>=1.9.0
+
+# 可视化
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# 机器学习
+scikit-learn>=1.1.0
+
+# 生存分析
+lifelines>=0.27.0
+
+# 统计分析
+statsmodels>=0.13.0
+
+# 报告生成
+jinja2>=3.0.0
+
+# 数据验证
+pydantic>=1.10.0
+
+# 进度条
+tqdm>=4.64.0
+
+# 日期时间处理
+python-dateutil>=2.8.0
+
+# Excel文件处理（可选）
+openpyxl>=3.0.0
+xlrd>=2.0.0
